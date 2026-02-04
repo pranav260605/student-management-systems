@@ -1,0 +1,16 @@
+[
+  {
+    "id": 3,
+    "name": "rand",
+    "age": 20,
+    "branch": "edc",
+    "phone": 23
+  },
+  {
+    "id": 4,
+    "name": "and",
+    "age": 23,
+    "branch": "ece",
+    "phone": 234
+  }
+]
